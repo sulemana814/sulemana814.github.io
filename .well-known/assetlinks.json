@@ -1,0 +1,14 @@
+[
+  {
+    "relation": [
+      "delegate_permission/common.handle_all_urls"
+    ],
+    "target": {
+      "namespace": "android_app",
+      "package_name": "com.kidsb.academy",
+      "sha256_cert_fingerprints": [
+        "D6:69:D9:68:30:AF:C2:54:DE:25:38:3A:89:FB:76:BC:4A:A8:9A:1C:9B:60:78:A2:19:38:FA:ED:2D:30:18:5A"
+      ]
+    }
+  }
+]
